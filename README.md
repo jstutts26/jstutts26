@@ -1,5 +1,5 @@
 ## Hi there 👋
-🌱 I’m currently learning about Git, GitHub and VS Code.
+🌱 I’m currently learning about Git, GitHub and VS Code!
 <!--
 **jstutts26/jstutts26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
